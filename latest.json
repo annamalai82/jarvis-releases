@@ -1,1 +1,8 @@
-{"versionCode":0,"versionName":"0.0.0","apkUrl":"","sha256":"","notes":"No release yet."}
+{
+  "versionCode": 109,
+  "versionName": "0.2.9",
+  "apkUrl": "https://raw.githubusercontent.com/annamalai82/jarvis-releases/main/apks/Jarvis-0.2.9.apk",
+  "sha256": "abd59cce0a7e374f66dd992f52402d36aec236eb2dfaeb734abecc27aa1c0140",
+  "notes": "",
+  "publishedAt": "2026-12-09T16:09:23Z"
+}
