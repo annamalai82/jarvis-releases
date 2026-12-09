@@ -1,8 +1,8 @@
 {
-  "versionCode": 109,
-  "versionName": "0.2.9",
-  "apkUrl": "https://raw.githubusercontent.com/annamalai82/jarvis-releases/main/apks/Jarvis-0.2.9.apk",
-  "sha256": "abd59cce0a7e374f66dd992f52402d36aec236eb2dfaeb734abecc27aa1c0140",
-  "notes": "",
-  "publishedAt": "2026-12-09T16:09:23Z"
+  "versionCode": 111,
+  "versionName": "0.2.11",
+  "apkUrl": "https://raw.githubusercontent.com/annamalai82/jarvis-releases/main/apks/Jarvis-0.2.11.apk",
+  "sha256": "f687e211f773b05f3862541a2be878b2f67ff1cfd73fd61c5a173d25ad8ab879",
+  "notes": "Fix v0.2 crash-on-launch: guard the keystore, enable real R8 keep rules, remove the auto-updater",
+  "publishedAt": "2026-12-09T22:36:14Z"
 }
