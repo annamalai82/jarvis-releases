@@ -1,8 +1,8 @@
 {
-  "versionCode": 119,
-  "versionName": "0.2.19",
-  "apkUrl": "https://raw.githubusercontent.com/annamalai82/jarvis-releases/main/apks/Jarvis-0.2.19.apk",
-  "sha256": "2fdad39820304a1986bba8aa6394292f2e5cfb81e6db92bb1950479245ff7c08",
-  "notes": "Fix two CI-only bugs found on the first real run",
-  "publishedAt": "2026-12-10T10:00:22Z"
+  "versionCode": 121,
+  "versionName": "0.2.21",
+  "apkUrl": "https://raw.githubusercontent.com/annamalai82/jarvis-releases/main/apks/Jarvis-0.2.21.apk",
+  "sha256": "503c7dcc1a99537d4298ea7546e1c507d5e3d2c61b2731fd369919ad7f78e486",
+  "notes": "Fix final-review findings: pipefail, native-junit path, graceful failure",
+  "publishedAt": "2026-12-10T10:23:25Z"
 }
