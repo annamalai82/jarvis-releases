@@ -1,8 +1,8 @@
 {
-  "versionCode": 111,
-  "versionName": "0.2.11",
-  "apkUrl": "https://raw.githubusercontent.com/annamalai82/jarvis-releases/main/apks/Jarvis-0.2.11.apk",
-  "sha256": "f687e211f773b05f3862541a2be878b2f67ff1cfd73fd61c5a173d25ad8ab879",
-  "notes": "Fix v0.2 crash-on-launch: guard the keystore, enable real R8 keep rules, remove the auto-updater",
-  "publishedAt": "2026-12-09T22:36:14Z"
+  "versionCode": 113,
+  "versionName": "0.2.13",
+  "apkUrl": "https://raw.githubusercontent.com/annamalai82/jarvis-releases/main/apks/Jarvis-0.2.13.apk",
+  "sha256": "73405a4ca07e01f284dcbfd0b00a1a8a8ece5e557af28bddd5c9278cf487b5ac",
+  "notes": "Fix 'open ...' commands failing: split PendingIntent background-start options",
+  "publishedAt": "2026-12-10T05:46:49Z"
 }
