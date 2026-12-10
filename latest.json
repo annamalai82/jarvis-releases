@@ -1,8 +1,8 @@
 {
-  "versionCode": 113,
-  "versionName": "0.2.13",
-  "apkUrl": "https://raw.githubusercontent.com/annamalai82/jarvis-releases/main/apks/Jarvis-0.2.13.apk",
-  "sha256": "73405a4ca07e01f284dcbfd0b00a1a8a8ece5e557af28bddd5c9278cf487b5ac",
-  "notes": "Fix 'open ...' commands failing: split PendingIntent background-start options",
-  "publishedAt": "2026-12-10T05:46:49Z"
+  "versionCode": 115,
+  "versionName": "0.2.15",
+  "apkUrl": "https://raw.githubusercontent.com/annamalai82/jarvis-releases/main/apks/Jarvis-0.2.15.apk",
+  "sha256": "b2a1f01853c17749061c67c1a54cc83136ee51efa6016772ef7c691f2a70a9e9",
+  "notes": "Add close-app voice/typed commands: close/quit/exit/shut/kill/stop <app>, close all, go home",
+  "publishedAt": "2026-12-10T07:25:40Z"
 }
