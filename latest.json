@@ -1,8 +1,8 @@
 {
-  "versionCode": 115,
-  "versionName": "0.2.15",
-  "apkUrl": "https://raw.githubusercontent.com/annamalai82/jarvis-releases/main/apks/Jarvis-0.2.15.apk",
-  "sha256": "b2a1f01853c17749061c67c1a54cc83136ee51efa6016772ef7c691f2a70a9e9",
-  "notes": "Add close-app voice/typed commands: close/quit/exit/shut/kill/stop <app>, close all, go home",
-  "publishedAt": "2026-12-10T07:25:40Z"
+  "versionCode": 119,
+  "versionName": "0.2.19",
+  "apkUrl": "https://raw.githubusercontent.com/annamalai82/jarvis-releases/main/apks/Jarvis-0.2.19.apk",
+  "sha256": "2fdad39820304a1986bba8aa6394292f2e5cfb81e6db92bb1950479245ff7c08",
+  "notes": "Fix two CI-only bugs found on the first real run",
+  "publishedAt": "2026-12-10T10:00:22Z"
 }
