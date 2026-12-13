@@ -1,8 +1,8 @@
 {
-  "versionCode": 123,
-  "versionName": "0.2.23",
-  "apkUrl": "https://raw.githubusercontent.com/annamalai82/jarvis-releases/main/apks/Jarvis-0.2.23.apk",
-  "sha256": "b130832192813e1401e86cf1c0f53bc6a426da1f3b3d0d98934ae69b468fc0c0",
-  "notes": "Add pulsing voice orb, follow-up listening window and screen awareness",
-  "publishedAt": "2026-12-13T07:47:51Z"
+  "versionCode": 125,
+  "versionName": "0.2.25",
+  "apkUrl": "https://raw.githubusercontent.com/annamalai82/jarvis-releases/main/apks/Jarvis-0.2.25.apk",
+  "sha256": "40855f9089faf97cc20821e5c3a699ebf2b101066e8ec593b6b6d5352729f5f1",
+  "notes": "",
+  "publishedAt": "2026-12-13T08:20:45Z"
 }
