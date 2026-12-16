@@ -1,8 +1,8 @@
 {
-  "versionCode": 125,
-  "versionName": "0.2.25",
-  "apkUrl": "https://raw.githubusercontent.com/annamalai82/jarvis-releases/main/apks/Jarvis-0.2.25.apk",
-  "sha256": "40855f9089faf97cc20821e5c3a699ebf2b101066e8ec593b6b6d5352729f5f1",
-  "notes": "",
-  "publishedAt": "2026-12-13T08:20:45Z"
+  "versionCode": 127,
+  "versionName": "0.2.27",
+  "apkUrl": "https://raw.githubusercontent.com/annamalai82/jarvis-releases/main/apks/Jarvis-0.2.27.apk",
+  "sha256": "157b68fec5c2ce6c30161bafe63b69c9e2f15b56a4575138201f48a77de8510d",
+  "notes": "Merge PR #2: Jarvis Android assistant (v0.2.25)",
+  "publishedAt": "2026-12-16T17:37:19Z"
 }
