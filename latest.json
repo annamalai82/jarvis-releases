@@ -1,8 +1,8 @@
 {
-  "versionCode": 129,
-  "versionName": "0.2.29",
-  "apkUrl": "https://raw.githubusercontent.com/annamalai82/jarvis-releases/main/apks/Jarvis-0.2.29.apk",
-  "sha256": "feb34d0d2a0c30bba19dc727959d142ca645246ac14a001ffbe92d5be610f84d",
-  "notes": "Merge PR #3: Windows phrasing fixes, bot relay worker, resume pending bot requests",
-  "publishedAt": "2026-12-16T17:50:28Z"
+  "versionCode": 132,
+  "versionName": "0.2.32",
+  "apkUrl": "https://raw.githubusercontent.com/annamalai82/jarvis-releases/main/apks/Jarvis-0.2.32.apk",
+  "sha256": "ac3e264302615062806d8d41c500c41feebb72bdeeaba568e3dc1b593b9e7712",
+  "notes": "Merge PR #4: Voice lock (only your voice wakes Jarvis)",
+  "publishedAt": "2026-12-17T13:04:26Z"
 }
